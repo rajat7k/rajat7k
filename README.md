@@ -37,13 +37,13 @@
 
 ---
 
-**Software engineer** with **3+ years** building web products in React, Next.js, and TypeScript.
+**Software engineer (full-stack, product-focused)** with **3.5 years** at NxtWave, building web products in React, Next.js, and TypeScript for 1M+ learners.
 
 I like clean UI, solid frontend architecture, and using **Cursor / Claude / Copilot** as extra hands — not as a replacement for thinking.
 
-Also co-founder of **[OldMachine](https://oldmachine.in/)** — a marketplace to buy and sell used industrial machinery across India (CNC, lathes, fabrication, plant equipment). I lead product and engineering there.
+I've also built two products end to end as the sole engineer: **[OldMachine](https://oldmachine.in/)**, a marketplace to buy and sell used industrial machinery across India (1,100+ users), and **[certAInty](https://thecertainty.in/)**, a voice-led learning app for children.
 
-- 🔭 Shipping [OldMachine](https://oldmachine.in/)
+- 🔭 Open to SDE-2 roles (full-stack / product engineering), available immediately
 - 🧠 Playing with AI-assisted coding and frontend architecture
 - 🧩 DSA on [LeetCode](https://leetcode.com/u/rajat7k/)
 - ✍️ Occasional notes on JS internals
