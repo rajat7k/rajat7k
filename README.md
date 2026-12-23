@@ -1,86 +1,66 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,15,24&height=200&section=header&text=Rajat%20Kaushik&fontSize=54&fontColor=0969DA&animation=twinkling&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%203%2B%20years%20%C2%B7%20React%20%C2%B7%20AI&descAlignY=58&descAlign=50" alt="header" />
-
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" alt="wave" />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=2500&pause=600&color=0969DA&center=true&vCenter=true&repeat=true&width=720&height=50&lines=Hey%2C+I'm+Rajat;Software+Engineer;Building+OldMachine;React+%7C+Next.js+%7C+AI" alt="typing" />
-
-  <br /><br />
-
-  <a href="https://rajat7k-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-0969DA?style=for-the-badge&logo=vercel&logoColor=white" height="40" alt="portfolio" />
-  </a>
-  &nbsp;
-  <a href="https://oldmachine.in/">
-    <img src="https://img.shields.io/badge/OldMachine-1F6FEB?style=for-the-badge&logo=shopify&logoColor=white" height="40" alt="oldmachine" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/rajat7k/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="40" alt="linkedin" />
-  </a>
-  &nbsp;
-  <a href="https://leetcode.com/u/rajat7k/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" height="40" alt="leetcode" />
-  </a>
-  &nbsp;
-  <a href="mailto:kaushikrajat777@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="40" alt="email" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/rajat7k">
-    <img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" height="40" alt="github" />
-  </a>
-
-  <br /><br />
-
-  <img src="https://komarev.com/ghpvc/?username=rajat7k&label=Profile%20views&color=0969da&style=for-the-badge" height="32" alt="views" />
-</div>
-
----
-
-**Software engineer (full-stack, product-focused)** with **3.5 years** at NxtWave, building web products in React, Next.js, and TypeScript for 1M+ learners.
-
-I like clean UI, solid frontend architecture, and using **Cursor / Claude / Copilot** as extra hands — not as a replacement for thinking.
-
-I've also built two products end to end as the sole engineer: **[OldMachine](https://oldmachine.in/)**, a marketplace to buy and sell used industrial machinery across India (1,100+ users), and **[certAInty](https://thecertainty.in/)**, a voice-led learning app for children.
-
-- 🔭 Open to SDE-2 roles (full-stack / product engineering), available immediately
-- 🧠 Playing with AI-assisted coding and frontend architecture
-- 🧩 DSA on [LeetCode](https://leetcode.com/u/rajat7k/)
-- ✍️ Occasional notes on JS internals
-
----
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,python,html,css,tailwind,redux,graphql,nodejs,mongodb,aws,jest,git,github,vscode&perline=9" alt="skills" />
-</p>
-
-<p align="center">
+<p><a href="https://www.rajat7k.in">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=rajat7k&show_icons=true&hide_border=true&theme=tokyonight" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=rajat7k&show_icons=true&hide_border=true&theme=default" alt="stats" />
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/hero-m-still.webp" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-w-still.webp" />
+    <source media="(max-width: 600px)" srcset="assets/hero-m.webp" />
+    <img src="assets/hero-w.webp" width="100%" alt="I build products end to end. Rajat Kaushik, product-focused software engineer. A portrait made of 3D blocks waves, bursts apart and rebuilds itself." />
   </picture>
+</a></p>
+
+<p align="center">
+  <a href="https://www.rajat7k.in"><img src="assets/btn-portfolio.png" width="124" alt="Portfolio" /></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/rajat7k/"><img src="assets/btn-linkedin.png" width="124" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="https://leetcode.com/u/rajat7k/"><img src="assets/btn-leetcode.png" width="124" alt="LeetCode" /></a>
+  &nbsp;
+  <a href="mailto:kaushikrajat777@gmail.com"><img src="assets/btn-email.png" width="124" alt="Email" /></a>
+</p>
+
+I'm Rajat, a product-focused software engineer in Hyderabad. I spent three and a half years at NxtWave, then built two products on my own: the screens, the servers, and whatever breaks the day after launch.
+
+## Products I've built alone
+
+<p><a href="https://store.oldmachine.in/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=rajat7k&layout=compact&langs_count=6&hide_border=true&theme=tokyonight" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rajat7k&layout=compact&langs_count=6&hide_border=true&theme=default" alt="top languages" />
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/oldmachine-m-still.webp" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/oldmachine-w-still.webp" />
+    <source media="(max-width: 600px)" srcset="assets/oldmachine-m.webp" />
+    <img src="assets/oldmachine-w.webp" width="100%" alt="OldMachine: a marketplace for used industrial machines across India. 1,100+ users, 200+ live listings, daily enquiries up 49% the week after a login fix." />
   </picture>
-</p>
+</a></p>
 
-<p align="center">
-  <a href="https://github.com/rajat7k/Doctor-Appointment-Booking-App">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=rajat7k&repo=Doctor-Appointment-Booking-App&theme=transparent&hide_border=true" alt="Doctor Appointment Booking App" />
-  </a>
-  <a href="https://github.com/rajat7k/nextjs-dashboard">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=rajat7k&repo=nextjs-dashboard&theme=transparent&hide_border=true" alt="Next.js Dashboard" />
-  </a>
-</p>
-
-<p align="center">
+<p><a href="https://apps.apple.com/app/id6815606811">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rajat7k/rajat7k/output/github-contribution-grid-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/rajat7k/rajat7k/output/github-contribution-grid-snake.svg" alt="contribution snake" />
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/certainty-m-still.webp" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/certainty-w-still.webp" />
+    <source media="(max-width: 600px)" srcset="assets/certainty-m.webp" />
+    <img src="assets/certainty-w.webp" width="100%" alt="certAInty: a voice-led learning app for children aged 6 to 10, live on the App Store." />
   </picture>
-</p>
+</a></p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,15,24&height=110&section=footer" alt="footer" />
-</p>
+## Where I learned to do it
+
+<p><a href="https://www.rajat7k.in/#nxtwave">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/nxtwave-m-still.webp" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/nxtwave-w-still.webp" />
+    <source media="(max-width: 600px)" srcset="assets/nxtwave-m.webp" />
+    <img src="assets/nxtwave-w.webp" width="100%" alt="NxtWave: 3.5 years, intern to SDE, on platforms that 1M+ learners use. Webinar lead conversion up 28%, 1,000+ live sessions a month, 20k+ applications through the NIAT portal." />
+  </picture>
+</a></p>
+
+## What I work with
+
+- **Web:** React, Next.js, TypeScript, TanStack Query, XState
+- **Mobile:** React Native, Expo
+- **Backend:** Django REST, PostgreSQL, AWS
+- **Every day:** Nx, PostHog, Claude, Cursor, Copilot
+
+Most of this code lives in private repositories. [Pick a skill on my site](https://www.rajat7k.in/#work) to see where I've used it.
+
+## Things I've written
+
+- [Understanding Proxy objects in frontend development](https://www.linkedin.com/pulse/understanding-proxy-objects-frontend-development-rajat-kaushik-4vrbc/)
+- [The day I stopped thinking like a developer](https://www.linkedin.com/posts/rajat7k_softwareengineering-productengineering-activity-7471629524095524864-G33p)
+- [Every developer can build a search box](https://www.linkedin.com/posts/rajat7k_reactjs-frontenddevelopment-javascript-activity-7471252484590587904-MWWl)
